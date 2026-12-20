@@ -7,10 +7,10 @@
 ### 대표 프로젝트
 
 **[The Campus](https://github.com/steinsring/TheCampus-2.0/tree/main/Assets/Scripts)**　`Unity` `C#`　[Google Play](https://play.google.com/store/apps/details?id=com.ExPStudio.TheCampus&hl=ko)<br>
-아이템 조합, 퀘스트 저장 및 복원
+홍익대 캠퍼스가 배경인 공포 방탈출 게임
 
 **[The First Foreigner](https://github.com/steinsring/Projext_S_DelAsset/tree/main/Source/Project_S/Private)**　`UE5` `C++`　[Steam](https://store.steampowered.com/app/3634090/The_First_Foreigner/)<br>
-단어 선택 UI, 타이머, 난이도 설정
+사물과 몸짓만으로 단어를 맞히는 협동 게임
 
 **[HTTP/1.1 웹 서버](https://github.com/steinsring/week13-web-server/tree/LJM-web-server)**　`C` `Linux`<br>
 epoll 기반 동시 요청 처리, 로드 밸런싱
