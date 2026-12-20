@@ -7,7 +7,7 @@
 ### 대표 프로젝트
 
 **[The Campus](https://github.com/steinsring/TheCampus-2.0/tree/main/Assets/Scripts)**　`Unity` `C#`　[Google Play](https://play.google.com/store/apps/details?id=com.ExPStudio.TheCampus&hl=ko)<br>
-홍익대 캠퍼스가 배경인 공포 방탈출 게임
+대학 캠퍼스가 배경인 공포 방탈출 게임
 
 **[The First Foreigner](https://github.com/steinsring/Projext_S_DelAsset/tree/main/Source/Project_S/Private)**　`UE5` `C++`　[Steam](https://store.steampowered.com/app/3634090/The_First_Foreigner/)<br>
 사물과 몸짓만으로 단어를 맞히는 협동 게임
